@@ -1,5 +1,13 @@
 # 🧩 Match Liste — Matchfixes Changelog
 
+## v0.30 (DE)
+
+- 🚫 `microsoft.notes` ausgeschlossen
+
+## v0.30 (EN)
+
+- 🚫 `microsoft.notes` excluded
+
 ## v0.29 (DE)
 
 - 🎯 `Pokemon - Smaragd Edition` Mapping auf `Pokemon - Emerald Edition` hinzugefügt
