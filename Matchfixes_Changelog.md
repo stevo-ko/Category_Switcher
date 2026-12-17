@@ -1,5 +1,13 @@
 # 🧩 Match Liste — Matchfixes Changelog
 
+## v0.33 (DE)
+
+- 🎯 `Project Shadow` Mapping auf `Thief VR: Legacy Of Shadow` hinzugefügt
+
+## v0.33 (EN)
+
+- 🎯 `Project Shadow` Mapping to `Thief VR: Legacy Of Shadow` added
+
 ## v0.32 (DE)
 
 - 🚫 `ovrt-cleanup` ausgeschlossen
