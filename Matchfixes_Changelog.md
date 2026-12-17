@@ -1,5 +1,43 @@
 # 🧩 Match Liste — Matchfixes Changelog
 
+## v0.32 (DE)
+
+- 🚫 `ovrt-cleanup` ausgeschlossen
+- 🚫 `ovr toolkit settings` ausgeschlossen
+- 🚫 `vrserver` ausgeschlossen
+- 🚫 `ovrtoolkit-launcher` ausgeschlossen
+- 🚫 `ovr toolkit launcher` ausgeschlossen
+- 🚫 `ovr toolkit` ausgeschlossen
+- 🚫 `ovrtoolkit-task` ausgeschlossen
+- 🚫 `ovrt-uwpbridge` ausgeschlossen
+- 🚫 `keyboardloader` ausgeschlossen
+- 🚫 `gameloader` ausgeschlossen
+- 🚫 `vrcompositor` ausgeschlossen
+- 🚫 `steamtours` ausgeschlossen
+- 🚫 `vrwebhelper` ausgeschlossen
+- 🚫 `vrmonitor` ausgeschlossen
+- 🚫 `vrdashboard` ausgeschlossen
+- 🚫 `crashmailer` ausgeschlossen
+
+## v0.32 (EN)
+
+- 🚫 `ovrt-cleanup` excluded
+- 🚫 `ovr toolkit settings` excluded
+- 🚫 `vrserver` excluded
+- 🚫 `ovrtoolkit-launcher` excluded
+- 🚫 `ovr toolkit launcher` excluded
+- 🚫 `ovr toolkit` excluded
+- 🚫 `ovrtoolkit-task` excluded
+- 🚫 `ovrt-uwpbridge` excluded
+- 🚫 `keyboardloader` excluded
+- 🚫 `gameloader` excluded
+- 🚫 `vrcompositor` excluded
+- 🚫 `steamtours` excluded
+- 🚫 `vrwebhelper` excluded
+- 🚫 `vrmonitor` excluded
+- 🚫 `vrdashboard` excluded
+- 🚫 `crashmailer` excluded
+
 ## v0.31 (DE)
 
 - 🚫 `streamavatars` ausgeschlossen
