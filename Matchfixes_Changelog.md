@@ -1,5 +1,13 @@
 # 🧩 Match Liste — Matchfixes Changelog
 
+## v0.31 (DE)
+
+- 🚫 `streamavatars` ausgeschlossen
+
+## v0.31 (EN)
+
+- 🚫 `streamavatars` excluded
+
 ## v0.30 (DE)
 
 - 🚫 `microsoft.notes` ausgeschlossen
